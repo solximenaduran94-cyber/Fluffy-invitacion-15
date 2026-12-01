@@ -70,19 +70,20 @@
 }
 
 .bg-fluffy-gradient {
-  background: linear-gradient(135deg, rgba(255, 240, 245, 0.3) 0%, rgba(255, 250, 252, 0.35) 100%),
+  background: linear-gradient(135deg, rgba(255, 240, 245, 0.25) 0%, rgba(255, 245, 248, 0.3) 100%),
               url('/src/assets/floffy_corazones.jpg');
   background-size: cover;
   background-position: center;
-  background-repeat: repeat;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.82);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 182, 193, 0.6);
-  box-shadow: 0 10px 35px rgba(255, 150, 180, 0.15);
+  background: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 182, 193, 0.5);
+  box-shadow: 0 10px 35px rgba(255, 150, 180, 0.18);
 }
 
 .quilted-pattern {
