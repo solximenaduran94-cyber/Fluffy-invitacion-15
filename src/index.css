@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #fff0f5;
+    color: #4a3b4c;
+    overflow-x: hidden;
+  }
+}
+
+.font-romantic {
+  font-family: 'Dancing Script', cursive;
+}
+
+.font-serif-delicate {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-handwritten {
+  font-family: 'Sacramento', cursive;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-20px) translateX(10px); }
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh) translateX(0); opacity: 0; }
+  15% { opacity: 0.8; }
+  85% { opacity: 0.8; }
+  100% { transform: translateY(105vh) translateX(15px); opacity: 0; }
+}
+
+@keyframes sparkle-pop {
+  0% { transform: scale(0.3) translateY(0); opacity: 1; }
+  100% { transform: scale(1.4) translateY(-25px); opacity: 0; }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+.sparkle-falling {
+  position: absolute;
+  top: -15px;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: fall linear infinite;
+  box-shadow: 0 0 6px currentColor;
+}
+
+.sparkle-click-effect {
+  position: fixed;
+  pointer-events: none;
+  border-radius: 50%;
+  animation: sparkle-pop 0.6s ease-out forwards;
+  z-index: 9999;
+  box-shadow: 0 0 8px currentColor;
+}
+
+.bg-fluffy-gradient {
+  background: linear-gradient(135deg, rgba(255, 240, 245, 0.1) 0%, rgba(255, 250, 252, 0.15) 100%),
+              url('/src/assets/floffy_corazones.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 10px 30px rgba(255, 150, 180, 0.1);
+}
+
+.quilted-pattern {
+  background-image: radial-gradient(#ffc0cb 0.75px, transparent 0.75px), radial-gradient(#ffc0cb 0.75px, #fff5f8 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+
+
